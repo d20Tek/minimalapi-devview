@@ -15,8 +15,10 @@
 ## Installation
 Install via NuGet:
 
+> Version 1.1.8 is the next patch release and is not published yet. Use the latest published version until it is available.
+
 ```cmd
-PM > Install-Package D20Tek.MinimalApi.DevView --version 1.1.7
+PM > Install-Package D20Tek.MinimalApi.DevView --version 1.1.8
 ```
 
 To install in the Visual Studio UI, go to the Tools menu > "Manage NuGet Packages". Then search for D20Tek.MinimalApi.DevView, and install whichever package version you require from there.
